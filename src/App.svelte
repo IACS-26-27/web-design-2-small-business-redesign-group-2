@@ -9,12 +9,7 @@ import SiteHeader from './lib/SiteHeader.svelte';
 <header>
   <img src="screenshot2.png" alt="Industrial Motions Engineering logo" />
 </header>
-  <p>
-    Read README.md, choose your business, and complete PLAN.md before building.
-  </p>
-  <section aria-labelledby="example-heading">
-  
-  </section>
+
   <p>Replace this example with the first component from your own plan.</p>
   <p><a href="citations.html">Sources and AI acknowledgments</a></p>
 
@@ -49,6 +44,33 @@ import SiteHeader from './lib/SiteHeader.svelte';
       expertise to produce versions of your 
       part that will help us ready it for final 
       production."
+      />
+    <ProcessStepCard
+    stepNumber="04"
+    title="Low Volume to High Volume Production"
+    description="Because of our expansive facility, 
+    IME has the capacity to handle all types of 
+    production volume and can deliver on projects of 
+    just about any size. We will work with you to 
+    establish a timeline for production."
+    />
+    <ProcessStepCard
+    stepNumber="05"
+    title="Assembly"
+    description="All assembly work takes place 
+    on-site and in IME's professional, capable hands. 
+    This means that the final product will be 
+    quality-assured and each component will inspected 
+    for precision engineering."
+    />
+    <ProcessStepCard
+    stepNumber="06"
+    title="Completion"
+    description="When we deliver your part(s), we are 
+    always here to help you refine the part or with 
+    additional parts or services. No matter the kind 
+    of project, get in touch today to find out how 
+    IME can help you."
     />
   </div>
 </section>
