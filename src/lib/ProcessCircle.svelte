@@ -3,6 +3,7 @@ let{
     stepNumber="01",
     title="Step Title",
     description="Step Description Goes Here",
+    imgUrl=null
 } =$props();
 </script>
 <style>
@@ -35,4 +36,7 @@ let{
   <span class="step-badge">Step {stepNumber}</span>
   <h3>{title}</h3>
   <p>{description}</p>
+  {#if imgUrl}
+    <img src={imgUrl}>
+  {/if}
 </article>

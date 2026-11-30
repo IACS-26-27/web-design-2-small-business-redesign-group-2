@@ -1,13 +1,13 @@
 <script>
 import SiteHeader from './lib/SiteHeader.svelte';
-  import ProcessStepCard from './lib/ProcessStepCard.svelte';
+  import ProcessCircle from './lib/ProcessCircle.svelte';
   import OurPhilosphyQuote from './lib/OurPhilosphyQuote.svelte';
 </script>
 
 <!-- Instructor starter, drafted with OpenAI Codex: a neutral placeholder, not a business design. -->
 <main>
 <header>
-  <img src="screenshot2.png" alt="Industrial Motions Engineering logo" />
+  <img src="./screenshot2.png" alt="Industrial Motions Engineering logo" />
 </header>
 
   <p>Replace this example with the first component from your own plan.</p>
@@ -17,16 +17,19 @@ import SiteHeader from './lib/SiteHeader.svelte';
   <h2 id="process-heading">Our Engineering Process</h2>
 
   <div class="cards">
-    <ProcessStepCard
+    <ProcessCircle
       stepNumber="01"
       title="Concept"
+      imgUrl="concept.jpeg"
       description="We can either 
       take your pre-existing concept or use our 
       engineering know-how to bring your idea to life, 
       helping you make important decisions about the purpose, 
-      function and use of the part or parts to be designed.."
+      function and use of the part or parts to be designed" 
     />
-    <ProcessStepCard
+    imgUrl="./concept.jpeg"
+   
+    <ProcessCircle
       stepNumber="02"
       title="CAD"
       description="Your concept comes alive 
@@ -35,7 +38,10 @@ import SiteHeader from './lib/SiteHeader.svelte';
       We'll do all the heavy lifting to make sure 
       your parts will come out just the way you envision."
     />
-    <ProcessStepCard
+
+    imgUrl="./CAD.jpeg"
+
+    <ProcessCircle
       stepNumber="03"
       title="Prototype"
       description="Next, we head to the 
@@ -45,7 +51,10 @@ import SiteHeader from './lib/SiteHeader.svelte';
       part that will help us ready it for final 
       production."
       />
-    <ProcessStepCard
+
+      imgUrl="./Prototype.jpeg"
+
+    <ProcessCircle
     stepNumber="04"
     title="Low Volume to High Volume Production"
     description="Because of our expansive facility, 
@@ -54,7 +63,10 @@ import SiteHeader from './lib/SiteHeader.svelte';
     just about any size. We will work with you to 
     establish a timeline for production."
     />
-    <ProcessStepCard
+
+    imgUrl="./LV-HV.jpeg"
+
+    <ProcessCircle
     stepNumber="05"
     title="Assembly"
     description="All assembly work takes place 
@@ -63,7 +75,10 @@ import SiteHeader from './lib/SiteHeader.svelte';
     quality-assured and each component will inspected 
     for precision engineering."
     />
-    <ProcessStepCard
+
+    imgUrl="./assembly.jpeg"
+    
+    <ProcessCircle
     stepNumber="06"
     title="Completion"
     description="When we deliver your part(s), we are 
@@ -72,6 +87,9 @@ import SiteHeader from './lib/SiteHeader.svelte';
     of project, get in touch today to find out how 
     IME can help you."
     />
+
+    imgUrl="./completion.jpeg"
+
   </div>
 </section>
 </main>
