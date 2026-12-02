@@ -1,6 +1,6 @@
 <script>
 // AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
-// Student prompt: Implement the earlier suggestions for process photos and card layout.
+// Student prompt: Make the process tag a button that reveals its description and image when clicked.
 let {
     stepNumber="01",
     title="Step Title",
@@ -8,24 +8,43 @@ let {
     imgUrl=null,
     imageAlt=""
 } = $props();
+let expanded = $state(false);
 // AI-generated code ends here.
 </script>
 <style>
   /* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
-  Student prompt: Implement the earlier suggestions for process photos and card layout. */
+  Student prompt: Make the process tag a button that reveals its description and image when clicked. */
   .process-card {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(150px, 40%);
-    align-items: center;
-    gap: 1.25rem;
     border: 1px solid #d0d7de;
     border-radius: 8px;
     padding: 1.25rem;
     background-color: #f8fafc;
   }
 
+  .process-toggle {
+    display: block;
+    width: 100%;
+    padding: 0.25rem;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .process-toggle:hover {
+    color: #0284c7;
+  }
+
+  .process-toggle:focus-visible {
+    outline: 3px solid #0284c7;
+    outline-offset: 3px;
+  }
+
   .step-badge {
-    display: inline-block;
+    display: block;
     font-size: 0.85rem;
     font-weight: 700;
     color: #0284c7;
@@ -33,8 +52,20 @@ let {
   }
 
   h3 {
-    margin: 0 0 0.5rem 0;
+    margin: 0;
     font-size: 1.15rem;
+  }
+
+  .process-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(150px, 40%);
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: 1rem;
+  }
+
+  .process-details[hidden] {
+    display: none;
   }
 
   p {
@@ -51,22 +82,32 @@ let {
   }
 
   @media (max-width: 600px) {
-    .process-card {
+    .process-details {
       grid-template-columns: 1fr;
     }
   }
   /* AI-generated code ends here. */
 </style>
 <!-- AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
-Student prompt: Implement the earlier suggestions for process photos and card layout. -->
+Student prompt: Make the process tag a button that reveals its description and image when clicked. -->
 <article class="process-card">
-  <div>
+  <h3>
+    <button
+      class="process-toggle"
+      type="button"
+      aria-expanded={expanded}
+      aria-controls={`process-details-${stepNumber}`}
+      onclick={() => expanded = !expanded}
+    >
     <span class="step-badge">Step {stepNumber}</span>
-    <h3>{title}</h3>
+      {title}
+    </button>
+  </h3>
+  <div id={`process-details-${stepNumber}`} class="process-details" hidden={!expanded}>
     <p>{description}</p>
+    {#if imgUrl}
+      <img class="process-image" src={imgUrl} alt={imageAlt}>
+    {/if}
   </div>
-  {#if imgUrl}
-    <img class="process-image" src={imgUrl} alt={imageAlt}>
-  {/if}
 </article>
 <!-- AI-generated code ends here. -->
