@@ -10,7 +10,6 @@ import SiteHeader from './lib/SiteHeader.svelte';
   <img src="./screenshot2.png" alt="Industrial Motions Engineering logo" />
 </header>
 
-  <p>Replace this example with the first component from your own plan.</p>
   <p><a href="citations.html">Sources and AI acknowledgments</a></p>
 
   <section class="process-grid" aria-labelledby="process-heading">
