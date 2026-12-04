@@ -22,3 +22,65 @@ body {
   gap: 1rem;
 }
 
+/* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
+Student prompt: Soften the blue Our Process section with a smooth transition to white. */
+.process-grid {
+  padding: clamp(2.5rem, 5vw, 4rem) max(1.25rem, calc((100% - 73rem) / 2));
+  background: linear-gradient(110deg, #2c9df4 0%, #dceefa 48%, #fff 100%);
+  color: #20252b;
+}
+
+.process-grid h2 {
+  max-width: 73rem;
+  margin: 0 auto 1.5rem;
+  padding-left: 1rem;
+  border-left: 3px solid #126caf;
+  color: inherit;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.process-grid .cards {
+  max-width: 73rem;
+  margin-inline: auto;
+  gap: 1.25rem;
+}
+
+.process-grid .process-card {
+  height: 100%;
+  border-color: rgb(18 108 175 / 20%);
+  background-color: rgb(255 255 255 / 75%);
+  color: #20252b;
+}
+
+.process-grid .process-toggle:hover {
+  color: #126caf;
+}
+
+.process-grid .process-toggle:focus-visible {
+  outline-color: #126caf;
+}
+
+.process-grid .step-badge {
+  color: #126caf;
+}
+
+@media (max-width: 1000px) {
+  .process-grid .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .process-grid {
+    padding-inline: 1rem;
+  }
+
+  .process-grid .cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* AI-generated code ends here. */
+
