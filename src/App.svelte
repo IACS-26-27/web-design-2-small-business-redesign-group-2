@@ -2,35 +2,15 @@
 import SiteHeader from './lib/SiteHeader.svelte';
   import ProcessCircle from './lib/ProcessCircle.svelte';
   import OurPhilosphyQuote from './lib/OurPhilosphyQuote.svelte';
-
-  // AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
-  // Student prompt: Animate the logo on click to show the company name from its alt text.
-  let showLogoName = $state(false);
-  const logoAlt = 'Industrial Motions Engineering, Inc. logo';
-  const companyName = logoAlt.replace(/ logo$/i, '');
-  // AI-generated code ends here.
 </script>
 
 <!-- Instructor starter, drafted with OpenAI Codex: a neutral placeholder, not a business design. -->
 <main>
-<header class="logo-header">
-  <!-- AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
-  Student prompt: Animate the logo on click to show its company name, position the name on the right, and match the attached bold two-line text. -->
-  <button
-    class="logo-image-button"
-    type="button"
-    aria-expanded={showLogoName}
-    aria-controls="company-name"
-    onclick={() => showLogoName = !showLogoName}
-  >
-    <img src="./screenshot2.png" alt={logoAlt} />
-  </button>
-  <span id="company-name" class="logo-name" class:visible={showLogoName} aria-hidden={!showLogoName}>
-    {companyName}
-  </span>
-  <!-- AI-generated code ends here. -->
-  </header>
+<header>
+  <img src="./screenshot2.png" alt="Industrial Motions Engineering logo" class="logo"/>
+</header>
 
+  <p><a href="citations.html">Sources and AI acknowledgments</a></p>
 
   <section class="process-grid" aria-labelledby="process-heading">
   <h2 id="process-heading">Our Engineering Process</h2>
@@ -122,57 +102,4 @@ import SiteHeader from './lib/SiteHeader.svelte';
   margin-inline: auto;
 }
 
-/* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
-Student prompt: Keep the logo on the left and animate the company name into view on its right, matching the attached bold two-line text. */
-.logo-header {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 0.75rem;
-}
-
-.logo-image-button {
-  display: block;
-  flex: 0 0 auto;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  font: inherit;
-  cursor: pointer;
-}
-
-.logo-image-button:focus-visible {
-  outline: 3px solid #126caf;
-  outline-offset: 4px;
-}
-
-.logo-name {
-  display: block;
-  max-width: 0;
-  min-width: 0;
-  overflow: hidden;
-  opacity: 0;
-  white-space: normal;
-  color: #080808;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: clamp(1.5rem, 3.2vw, 2.25rem);
-  font-weight: 700;
-  line-height: 1.05;
-  transform: translateX(-0.4rem);
-  transition: max-width 250ms ease, opacity 250ms ease, transform 250ms ease;
-}
-
-.logo-name.visible {
-  max-width: 24rem;
-  opacity: 1;
-  transform: translateX(0);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .logo-name {
-    transition: none;
-  }
-}
-/* AI-generated code ends here. */
 </style>
