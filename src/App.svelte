@@ -110,6 +110,10 @@ import SiteHeader from './lib/SiteHeader.svelte';
     of project, get in touch today to find out how 
     IME can help you."
     />
+
+    <div class= "owner">
+    <p>Joe Fustolo, Jr. Owner</p>
+    </div>
     <!-- AI-generated code ends here. -->
   </div>
 </section>
@@ -174,5 +178,6 @@ Student prompt: Keep the logo on the left and animate the company name into view
     transition: none;
   }
 }
+
 /* AI-generated code ends here. */
 </style>
