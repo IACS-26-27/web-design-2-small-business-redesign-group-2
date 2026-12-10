@@ -92,19 +92,27 @@ Student prompt: Soften the blue Our Process section with a smooth transition to 
     grid-template-columns: 1fr;
   }
 }
+/* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
+Student prompt: Put the owner class text in the middle of the bottom. */
 .owner {
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 1.25rem;
-  font-weight: 500;
-  font-style: normal;
-  text-align: center;
-  margin-top: 1.5rem;
-  width: 100%;
-}
-.owner {
+  /* Font & centering */
   grid-column: 1 / -1;
+  justify-self: center;
+  font-family: "Space Grotesk", "Black Ops One", system-ui;
+  font-size: 1.25rem;
   text-align: center;
-  margin-top: 1.5rem;
+
+  /* Put it in a box matching your cards */
+  background-color: #ffffff;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  width: fit-content;
+  margin: 3rem auto 0;
+}
+
+.owner p {
+  margin: 0;
 }
 /* AI-generated code ends here. */
 
