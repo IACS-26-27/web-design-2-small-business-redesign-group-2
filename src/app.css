@@ -1,3 +1,118 @@
-body { 
-  margin: 0; 
+/* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
+Student prompt: Substitute Times New Roman with the provided Space Grotesk font.
+The font import and shared body rule are the small generated region. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
 }
+/* AI-generated code ends here. */
+
+.cards {
+  display: grid;
+  /* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
+  Student prompt: Implement the earlier suggestions for process photos and card layout. */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@media (max-width: 1000px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* AI-generated code ends here. */
+
+.cards-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
+Student prompt: Soften the blue Our Process section with a smooth transition to white. */
+.process-grid {
+  padding: clamp(2.5rem, 5vw, 4rem) max(1.25rem, calc((100% - 73rem) / 2));
+  background: linear-gradient(110deg, #2c9df4 0%, #dceefa 48%, #fff 100%);
+  color: #20252b;
+}
+
+.process-grid h2 {
+  max-width: 73rem;
+  margin: 0 auto 1.5rem;
+  padding-left: 1rem;
+  border-left: 3px solid #126caf;
+  color: inherit;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.process-grid .cards {
+  max-width: 73rem;
+  margin-inline: auto;
+  gap: 1.25rem;
+}
+
+.process-grid .process-card {
+  height: 100%;
+  border-color: rgb(18 108 175 / 20%);
+  background-color: rgb(255 255 255 / 75%);
+  color: #20252b;
+}
+
+.process-grid .process-toggle:hover {
+  color: #126caf;
+}
+
+.process-grid .process-toggle:focus-visible {
+  outline-color: #126caf;
+}
+
+.process-grid .step-badge {
+  color: #126caf;
+}
+
+@media (max-width: 1000px) {
+  .process-grid .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .process-grid {
+    padding-inline: 1rem;
+  }
+
+  .process-grid .cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
+Student prompt: Put the owner class text in the middle of the bottom. */
+.owner {
+  /* Font & centering */
+  grid-column: 1 / -1;
+  justify-self: center;
+  font-family: "Space Grotesk", "Black Ops One", system-ui;
+  font-size: 1.25rem;
+  text-align: center;
+
+  /* Put it in a box matching your cards */
+  background-color: #ffffff;
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  width: fit-content;
+  margin: 3rem auto 0;
+}
+
+.owner p {
+  margin: 0;
+}
+/* AI-generated code ends here. */
+
