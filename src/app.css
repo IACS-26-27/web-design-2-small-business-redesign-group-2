@@ -1,6 +1,16 @@
-body { 
-  margin: 0; 
+/* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
+Student prompt: Substitute Times New Roman with the provided Space Grotesk font.
+The font import and shared body rule are the small generated region. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
 }
+/* AI-generated code ends here. */
+
 .cards {
   display: grid;
   /* AI-generated code starts here — tool: Copilot (GitHub Copilot SDK in VS Code).
@@ -83,9 +93,9 @@ Student prompt: Soften the blue Our Process section with a smooth transition to 
   }
 }
 .owner {
-  font-family: "Black Ops One", system-ui; /* Or match the font in ProcessCircle.svelte */
-  font-size: 1.25rem;                      /* Adjust to match ProcessCircle's size */
-  font-weight: 400;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
   font-style: normal;
   text-align: center;
   margin-top: 1.5rem;
